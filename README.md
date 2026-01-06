@@ -27,7 +27,7 @@
 
 ## ⚡ My Approach  
 Most people build projects for grades.  
-I build projects as **signals** — prototypes pointing toward something larger.  
+I build projects as **signals**, prototypes pointing toward something larger.  
 
 Every repository is a **fragment of a bigger picture** still hidden from view.  
 
