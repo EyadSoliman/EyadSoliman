@@ -35,9 +35,9 @@ Every repository is a **fragment of a bigger picture** still hidden from view.
 
 ## 🛠 Tech Arsenal  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)  
-![AI/ML](https://img.shields.io/badge/AI%2FML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)  
-![Fintech](https://img.shields.io/badge/Fintech-0A0A0A?style=for-the-badge&logo=bitcoin&logoColor=white)  
-![APIs](https://img.shields.io/badge/APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)  
+![AI/ML](https://img.shields.io/badge/AI%2FML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Fintech](https://img.shields.io/badge/Fintech-0A0A0A?style=for-the-badge&logo=bitcoin&logoColor=white) 
+![APIs](https://img.shields.io/badge/APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Entrepreneur](https://img.shields.io/badge/Entrepreneur-228B22?style=for-the-badge&logo=rocket&logoColor=white)
 ---
 
